@@ -205,11 +205,11 @@ export const portfolio = {
     },
   ],
   certifications: [
-    { title: "MLOps Fundamentals", duration: "14-hour skill track", id: "7c613003362bd7798441b99cb91e84a6e2b6e23b" },
-    { title: "MLOps Deployment and Life Cycling", duration: "4-hour course", id: "3dd939000aeed0782d55a90b1b85eb42f0ed5c40" },
-    { title: "MLOps Concepts", duration: "2-hour course", id: "c78698d09411b7e505681dd71f55e441daa34e60" },
-    { title: "Developing Machine Learning Models for Production", duration: "4-hour course", id: "d15b12268420dc2352a145dc12f918cc41807db5" },
-    { title: "Fully Automated MLOps", duration: "4-hour course", id: "28b31c412ddd1fa07660d5744b4079d6ce313ea2" },
+    { title: "MLOps Fundamentals", duration: "14-hour skill track", kind: "track", id: "7c613003362bd7798441b99cb91e84a6e2b6e23b" },
+    { title: "MLOps Deployment and Life Cycling", duration: "4-hour course", kind: "course", id: "3dd939000aeed0782d55a90b1b85eb42f0ed5c40" },
+    { title: "MLOps Concepts", duration: "2-hour course", kind: "course", id: "c78698d09411b7e505681dd71f55e441daa34e60" },
+    { title: "Developing Machine Learning Models for Production", duration: "4-hour course", kind: "course", id: "d15b12268420dc2352a145dc12f918cc41807db5" },
+    { title: "Fully Automated MLOps", duration: "4-hour course", kind: "course", id: "28b31c412ddd1fa07660d5744b4079d6ce313ea2" },
   ],
   awards: [
     {

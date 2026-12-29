@@ -27,7 +27,17 @@ export function Education() {
               <div>
                 <h4>{item.title}</h4>
                 <p className="award-org">{item.duration}</p>
-                <p>Credential ID <code>{item.id}</code></p>
+                <p>
+                  Credential ID{" "}
+                  <a
+                    href={`https://www.datacamp.com/completed/statement-of-accomplishment/${item.kind}/${item.id}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`View ${item.title} credential on DataCamp (opens in a new tab)`}
+                  >
+                    <code style={{ textDecoration: "underline" }}>{item.id}</code>
+                  </a>
+                </p>
               </div>
             </article>
           ))}
