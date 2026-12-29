@@ -4,6 +4,7 @@ import { Contact } from "@/components/Contact";
 import { Education } from "@/components/Education";
 import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
+import { FloatingProfiles } from "@/components/FloatingProfiles";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
 import { Projects } from "@/components/Projects";
@@ -16,6 +17,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
+      <FloatingProfiles />
       <JsonLd id="profile-structured-data" data={getProfileStructuredData()} />
       <main>
         <Hero />

@@ -181,6 +181,47 @@ body:has(.hero) .nav-shell { background: rgb(255 255 255 / 95%); border-color: v
 .contact-section { padding: 90px 0; background: var(--navy); color: white; text-align: center; }.contact-inner { max-width: 900px; }.contact-section .eyebrow { color: #fff; }.contact-inner > p:not(.eyebrow) { max-width: 650px; margin: 24px auto; color: #dddddd; }.contact-email { display: inline-flex; align-items: center; gap: 10px; margin-top: 15px; border-bottom: 1px solid rgba(255,255,255,.55); font-family: var(--font-serif), serif; font-size: clamp(1.25rem, 3vw, 2rem); }.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 42px; }.contact-links a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; border: 1px solid rgba(255,255,255,.27); border-radius: 999px; font-size: .75rem; font-weight: 700; transition: background .2s; }.contact-links a:hover { background: rgba(255,255,255,.12); }
 footer { padding: 25px 0; background: #000000; color: #dddddd; font-size: .68rem; }.footer-inner { display: flex; justify-content: space-between; gap: 20px; }.footer-inner p { margin: 0; }.footer-inner a { color: #dddddd; }
 
+.floating-profiles {
+  position: fixed;
+  z-index: 40;
+  top: 50%;
+  right: clamp(14px, 2vw, 36px);
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: opacity .25s ease, visibility .25s;
+}
+.floating-profiles[inert] { opacity: 0; visibility: hidden; pointer-events: none; }
+.floating-profiles a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--accent-dark);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  box-shadow: 0 4px 14px #27104d14;
+}
+.floating-profiles a:is(:hover, :focus-visible) { background: var(--accent); color: white; }
+@media (prefers-reduced-motion: no-preference) {
+  .floating-profiles svg { animation: profile-float 3.6s ease-in-out infinite; }
+  .floating-profiles a:nth-child(2) svg { animation-delay: -.6s; }
+  .floating-profiles a:nth-child(3) svg { animation-delay: -1.2s; }
+  .floating-profiles a:nth-child(4) svg { animation-delay: -1.8s; }
+  .floating-profiles:is(:hover, :focus-within) svg { animation-play-state: paused; }
+}
+@keyframes profile-float { 50% { transform: translateY(-4px); } }
+@media (max-width: 1330px), (max-height: 480px) {
+  .floating-profiles {
+    inset: auto 12px calc(12px + env(safe-area-inset-bottom)) auto;
+    flex-direction: row;
+    gap: 6px;
+    transform: none;
+  }
+}
+
 /* Featured work detail */
 .work-page { min-height: 100vh; background: var(--paper); }
 .leukocyte-page { --accent: #401577; --accent-dark: #27104d; --navy: #27104d; }
