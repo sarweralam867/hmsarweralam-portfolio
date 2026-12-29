@@ -61,20 +61,18 @@ export const siteConfig = {
 export const graduateResearch = {
   title: "Medical AI research | PhD and master’s by research",
   description: "H. M. Sarwer Alam is seeking PhD and master’s by research opportunities in medical computer vision, explainable AI and federated learning.",
-  questions: [
-    {
-      title: "How well do models transfer between hospitals?",
-      detail: "I want to test kidney segmentation models on CT scans from a hospital excluded from training, then measure how performance changes across scanners and imaging protocols.",
-    },
-    {
-      title: "When should a classifier ask for a second opinion?",
-      detail: "For blood smear images, I want to study whether uncertainty estimates can flag likely errors for expert review and whether explanations help reviewers spot those errors.",
-    },
-    {
-      title: "Can hospitals learn together with fewer labels?",
-      detail: "I’m interested in semi-supervised federated learning, especially how errors in automatically generated labels affect hospitals with fewer examples of rare conditions.",
-    },
+  interests: "My research interests include medical image segmentation and classification, explainable AI, and federated learning. I am particularly interested in developing models that perform reliably across clinical settings, especially when expert annotations are limited.",
+  departments: [
+    { name: "Computer Science", priority: "Very high" },
+    { name: "Computer Science and Engineering", priority: "Very high" },
+    { name: "Artificial Intelligence", priority: "Very high" },
+    { name: "Machine Learning", priority: "Very high" },
+    { name: "Biomedical Informatics", priority: "High" },
+    { name: "Biomedical Engineering", priority: "High" },
+    { name: "Electrical and Computer Engineering", priority: "High" },
+    { name: "Data Science", priority: "Medium-high" },
   ],
+  contribution: "I would be grateful for the opportunity to contribute to ongoing research in your laboratory. Drawing on my experience in medical image analysis and software engineering, I can assist with developing models, evaluating their performance, and writing reproducible research code.",
 };
 
 export const publicationSeo = {

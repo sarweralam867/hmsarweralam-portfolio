@@ -44,8 +44,12 @@ ${graduateResearch.description}
 Research statement: ${absoluteUrl(siteConfig.routes.research)}
 Academic CV: ${absoluteUrl(portfolio.links.cv)}
 
-Proposed research questions:
-${list(graduateResearch.questions.map((question) => question.title))}
+${graduateResearch.interests}
+
+Department preferences for graduate study:
+${list(graduateResearch.departments.map(({ name, priority }) => `${name} — ${priority} priority`))}
+
+${graduateResearch.contribution}
 
 ## Career interests
 

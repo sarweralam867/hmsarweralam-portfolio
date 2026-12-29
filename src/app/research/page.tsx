@@ -8,7 +8,7 @@ import styles from "./research.module.css";
 
 const url = absoluteUrl(siteConfig.routes.research);
 const title = `${siteConfig.name} | Medical AI research interests`;
-const { description, questions } = graduateResearch;
+const { description, interests, departments, contribution } = graduateResearch;
 const images = [absoluteUrl("/opengraph-image")];
 
 export const metadata: Metadata = {
@@ -43,12 +43,11 @@ export default function ResearchPage() {
         <p className="eyebrow">{siteConfig.name} · Research interests</p>
         <h1>Trustworthy AI for medical imaging</h1>
         <p className={styles.lead}>
-          I’m seeking PhD and master’s by research opportunities in computer vision and machine learning.
-          I want to understand when a model trained in one hospital can be trusted in another.
+          I am seeking PhD and master’s by research opportunities in computer vision and machine learning, with a focus on medical imaging.
         </p>
         <p>
-          I’m pursuing an M.Sc. in Computer Science and Engineering at BRAC University in Dhaka.
-          My research has taken me from analyzing kidney CT scans to classifying white blood cells in microscope images.
+          I am pursuing an M.Sc. in Computer Science and Engineering at BRAC University in Dhaka.
+          My published work covers kidney CT image analysis and white blood cell classification.
         </p>
         <div className={styles.links}>
           <a href={portfolio.links.email}><Mail size={17} /> Email me</a>
@@ -58,13 +57,19 @@ export default function ResearchPage() {
         </div>
       </header>
       <section>
-        <h2>Questions I’d like to explore</h2>
-        {questions.map(({ title, detail }) => (
-          <article key={title}>
-            <h3>{title}</h3>
-            <p>{detail}</p>
-          </article>
-        ))}
+        <h2>Research interests</h2>
+        <p>{interests}</p>
+        <table className={styles.departments}>
+          <caption>Department preferences for graduate study</caption>
+          <thead>
+            <tr><th scope="col">Department</th><th scope="col">Priority</th></tr>
+          </thead>
+          <tbody>
+            {departments.map(({ name, priority }) => (
+              <tr key={name}><th scope="row">{name}</th><td>{priority}</td></tr>
+            ))}
+          </tbody>
+        </table>
       </section>
       <section>
         <h2>Research experience</h2>
@@ -83,8 +88,9 @@ export default function ResearchPage() {
         ))}
       </section>
       <section>
-        <h2>For prospective supervisors</h2>
-        <p>If your group is working on any of these questions, I’d welcome a conversation about a research project or graduate opening.</p>
+        <h2>Research opportunities</h2>
+        <p>{contribution}</p>
+        <p>Thank you for considering my profile for a suitable graduate research position.</p>
         <a href={portfolio.links.email}>{portfolio.email} <ArrowUpRight size={16} /></a>
       </section>
     </main>
