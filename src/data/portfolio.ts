@@ -34,12 +34,11 @@ export const portfolio = {
   title: "Software Engineer | AI/ML Researcher",
   eyebrow: "Software Engineer · AI/ML Researcher",
   headline:
-    "I build intelligent software, from robust backend systems to trustworthy AI.",
+    "I’m open to collaborating on research and software development projects.",
   intro:
     "My work combines practical engineering with applied research, spanning backend development, machine learning, medical image analysis, and explainable AI.",
   email: "Sarweralam867@gmail.com",
   location: "Dhaka, Bangladesh",
-  availability: "Open to meaningful engineering and research collaborations",
   links: {
     github: "https://github.com/sarweralam867",
     linkedin: "https://www.linkedin.com/in/h-m-sarwer-alam-893431203",

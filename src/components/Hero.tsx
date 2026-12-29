@@ -22,22 +22,39 @@ export function Hero() {
           </div>
         </div>
         <aside className="identity-card" aria-label="Professional profile summary">
-          <svg className="river-scene" viewBox="0 0 460 246" aria-hidden="true">
-            <circle cx="295" cy="97" r="76" fill="#ed905e" />
-            <path fill="#d7d9e0" d="M12 169v-29h24v-18h15v14h21V98h8v-7h11v7h7v40h20v-18h21v21h20v-31h24v22h23v-9h15v16h18V98h24v26h24v-12h17v23h30V95h19v20h16v-9h24v32h25v-9h19v40Z" />
-            <g fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6">
-              <path d="M64 61q9-2 16 6 2-10 12-13m20-14q7 0 10 5 3-7 10-8m34 34q7 0 11 6 1-7 10-10" />
-              <path fill="var(--paper)" d="M19 169v-16h34v-10h9v-15h8v15h10v26m7 0v-21h19v-23h6v-10h9v10h7v44m11 0v-38h9v-9h8v9h14v38m6 0v-23h31v23m10 0v-18h19v18" />
-              <path d="M92 155h9m11-21v5m8-5v5m-8 8v5m8-5v5m26-13h17m-17 7h17m-17 7h17m16-1h25" />
-              <path fill="var(--paper)" d="M258 169v-26h23v-12h15v-9h8v9h16v38m10 0v-26h18v-17h14v17h13v-29h9v-10h8v10h8v55m7 0v-21h27v21" />
-              <path d="M289 139h23m-23 7h23m-23 7h23m71-31v8m9-8v8m-9 7v8m9-8v8M6 169h448M28 177h99m24 0h43m104 0h91m-64 7h113M9 191h44m17-6h35m253 11h40m-78 9h53m-325 6h111m-70 8h30m49 11h118m-35 8h49" />
-              <path fill="currentColor" d="M118 189q82 26 200-3l-26 20q-104 24-156-2Z" />
-              <path fill="#faf7ef" d="M162 198q9-34 28-34h51q17 0 25 32-56 10-104 2Z" />
-              <path d="M189 165q-13 9-16 34m30-34q-13 10-16 35m33-35q-13 10-16 35m34-35q-13 10-16 34m-52-16h69" />
-              <path fill="currentColor" d="M235 198q5-50 26-5Z" />
-              <circle cx="280" cy="152" r="5" fill="currentColor" />
-              <path fill="currentColor" d="m279 160-8 17 10 15 7-2-6-13 6-15Z" />
-              <path strokeWidth="3" d="m285 164 11 10 10-9m8-11-46 70" />
+          <svg className="space-scene" viewBox="0 0 480 300" aria-hidden="true">
+            <defs>
+              <radialGradient id="planet" cx="27%" cy="19%" r="79%">
+                <stop stopColor="#ede5ff" />
+                <stop offset=".21" stopColor="#aa83ff" />
+                <stop offset=".53" stopColor="#5341da" />
+                <stop offset=".78" stopColor="#203cb9" />
+                <stop offset="1" stopColor="#08091c" />
+              </radialGradient>
+              <linearGradient id="ring">
+                <stop stopColor="#486aff" />
+                <stop offset=".5" stopColor="#edeaff" />
+                <stop offset="1" stopColor="#995fff" />
+              </linearGradient>
+              <path id="star" d="M0-8Q0 0 7 0Q0 0 0 8Q0 0-7 0Q0 0 0-8" />
+            </defs>
+            <g fill="white">
+              <use href="#star" x="88" y="86" />
+              <use href="#star" x="379" y="210" />
+              <use href="#star" x="329" y="35" />
+              <circle cx="52" cy="163" r="1.3" /><circle cx="136" cy="50" r="2" />
+              <circle cx="410" cy="142" r="1.6" /><circle cx="295" cy="269" r="1.5" />
+              <circle cx="70" cy="248" r="1" /><circle cx="164" cy="265" r="2" />
+              <circle cx="429" cy="45" r="1" /><circle cx="223" cy="22" r="1" />
+            </g>
+            <g transform="translate(240 150) rotate(-21)" fill="none" stroke="url(#ring)">
+              <ellipse rx="225" ry="58" opacity=".4" />
+              <ellipse rx="199" ry="43" strokeWidth="3" />
+              <circle r="100" fill="url(#planet)" strokeWidth=".7" />
+              <path d="M-199 0a199 43 0 0 0 398 0" strokeWidth="3" />
+              <path d="M-225 0a225 58 0 0 0 450 0" opacity=".45" />
+              <circle cx="-171" cy="38" r="10" fill="#7950f5" stroke="none" />
+              <circle cx="161" cy="-40" r="6" fill="#557aff" stroke="none" />
             </g>
           </svg>
           <p className="location">Based in {portfolio.location}</p>
@@ -46,7 +63,6 @@ export function Hero() {
               <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>
             ))}
           </div>
-          <p className="availability"><span />{portfolio.availability}</p>
         </aside>
       </div>
     </section>
