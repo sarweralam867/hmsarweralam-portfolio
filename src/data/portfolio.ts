@@ -53,7 +53,7 @@ export const portfolio = {
     { value: "2025", label: "Best Thesis Award" },
   ],
   about: [
-    "I am a Computer Science and Engineering graduate from BRAC University, where I earned a 3.88/4.00 CGPA and received the Best Thesis Award. I now work as a Software Engineer Junior at BNX Network Inc., developing backend and ML-enabled systems.",
+    "I’m pursuing an M.Sc. in Computer Science and Engineering at BRAC University, where I earned my bachelor’s degree with a 3.88/4.00 CGPA and received the Best Thesis Award. I work as a junior software engineer at BNX Networks Inc. and a research intern at ELITE Research Lab LLC.",
     "My work sits where software engineering meets applied research: from FastAPI, Django, TCP services, and C# .NET applications to medical computer vision, explainable models, federated learning, and retrieval-augmented generation.",
   ],
   focusAreas: [
@@ -107,7 +107,17 @@ export const portfolio = {
   ] satisfies Publication[],
   experience: [
     {
-      organization: "BNX Network Inc.",
+      organization: "ELITE Research Lab LLC",
+      role: "Research Intern · Contract",
+      period: "September 2026 to Present",
+      location: "Queens, NY, USA · Remote",
+      highlights: [
+        "Work with the research team under supervisor guidance to complete assigned research tasks on schedule.",
+        "Devote at least 20 hours per week to research and submit weekly reports on activities, findings, and progress.",
+      ],
+    },
+    {
+      organization: "BNX Networks Inc.",
       role: "Software Engineer Junior · formerly Trainee Software Engineer",
       period: "April 2025 to Present",
       location: "Naperville, IL, USA · Dhaka, Bangladesh",
@@ -171,6 +181,12 @@ export const portfolio = {
   education: [
     {
       school: "BRAC University",
+      degree: "M.Sc. in Computer Science and Engineering",
+      period: "August 2026 to Present",
+      detail: "In progress · Expected graduation in December 2027",
+    },
+    {
+      school: "BRAC University",
       degree: "B.Sc. in Computer Science and Engineering",
       period: "2020 to 2024",
       detail: "CGPA 3.88/4.00 · Vice Chancellor’s List (4 semesters) · Dean’s List (5 semesters)",
@@ -187,6 +203,13 @@ export const portfolio = {
       period: "2017",
       detail: "GPA 5.00/5.00",
     },
+  ],
+  certifications: [
+    { title: "MLOps Fundamentals", duration: "14-hour skill track", id: "7c613003362bd7798441b99cb91e84a6e2b6e23b" },
+    { title: "MLOps Deployment and Life Cycling", duration: "4-hour course", id: "3dd939000aeed0782d55a90b1b85eb42f0ed5c40" },
+    { title: "MLOps Concepts", duration: "2-hour course", id: "c78698d09411b7e505681dd71f55e441daa34e60" },
+    { title: "Developing Machine Learning Models for Production", duration: "4-hour course", id: "d15b12268420dc2352a145dc12f918cc41807db5" },
+    { title: "Fully Automated MLOps", duration: "4-hour course", id: "28b31c412ddd1fa07660d5744b4079d6ce313ea2" },
   ],
   awards: [
     {

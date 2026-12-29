@@ -48,10 +48,10 @@ export function getProfileStructuredData() {
           name: "BRAC University",
           sameAs: "https://www.bracu.ac.bd/",
         },
-        worksFor: {
-          "@type": "Organization",
-          name: "BNX Network Inc.",
-        },
+        worksFor: [
+          { "@type": "Organization", name: "BNX Networks Inc." },
+          { "@type": "Organization", name: "ELITE Research Lab LLC" },
+        ],
         knowsAbout: [
           "Software Engineering",
           "Backend Development",
