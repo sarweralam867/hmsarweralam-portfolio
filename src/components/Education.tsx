@@ -1,4 +1,4 @@
-import { BadgeCheck, GraduationCap } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, GraduationCap } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
 
@@ -18,29 +18,31 @@ export function Education() {
             </article>
           ))}
         </div>
-        <div className="award-list certifications" id="certifications">
-          <h3>DataCamp certifications</h3>
-          <p className="period">Issued December 2026</p>
-          {portfolio.certifications.map((item) => (
-            <article key={item.id}>
-              <div className="award-icon"><BadgeCheck size={21} aria-hidden="true" /></div>
-              <div>
-                <h4>{item.title}</h4>
-                <p className="award-org">{item.duration}</p>
-                <p>
-                  Credential ID{" "}
-                  <a
-                    href={`https://www.datacamp.com/completed/statement-of-accomplishment/${item.kind}/${item.id}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`View ${item.title} credential on DataCamp (opens in a new tab)`}
-                  >
-                    <code style={{ textDecoration: "underline" }}>{item.id}</code>
-                  </a>
-                </p>
-              </div>
-            </article>
-          ))}
+        <div className="certifications" id="certifications">
+          <div className="cert-heading">
+            <h3>DataCamp certifications</h3>
+            <p>Issued December 2026</p>
+          </div>
+          <div className="cert-grid">
+            {portfolio.certifications.map((item) => (
+              <a
+                key={item.id}
+                className={`credential ${item.kind}`}
+                href={`https://www.datacamp.com/completed/statement-of-accomplishment/${item.kind}/${item.id}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`Credential ID: ${item.id}`}
+                aria-label={`View ${item.title}, ${item.duration} on DataCamp (opens in a new tab)`}
+              >
+                <BadgeCheck size={23} aria-hidden="true" />
+                <div>
+                  <h4>{item.title}</h4>
+                  <p>{item.duration}</p>
+                </div>
+                <span>View credential <ArrowUpRight size={16} aria-hidden="true" /></span>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
