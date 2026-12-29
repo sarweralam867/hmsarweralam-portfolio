@@ -20,6 +20,7 @@ export const siteConfig = {
   },
   routes: {
     home: "/",
+    research: "/research",
     renseg: "/work/renseg",
     leukocyteNet: "/work/leukocytenet",
   },
@@ -56,6 +57,25 @@ export const siteConfig = {
     },
   ],
 } as const;
+
+export const graduateResearch = {
+  title: "Medical AI research | PhD and master’s by research",
+  description: "H. M. Sarwer Alam is seeking PhD and master’s by research opportunities in medical computer vision, explainable AI and federated learning.",
+  questions: [
+    {
+      title: "How well do models transfer between hospitals?",
+      detail: "I want to test kidney segmentation models on CT scans from a hospital excluded from training, then measure how performance changes across scanners and imaging protocols.",
+    },
+    {
+      title: "When should a classifier ask for a second opinion?",
+      detail: "For blood smear images, I want to study whether uncertainty estimates can flag likely errors for expert review and whether explanations help reviewers spot those errors.",
+    },
+    {
+      title: "Can hospitals learn together with fewer labels?",
+      detail: "I’m interested in semi-supervised federated learning, especially how errors in automatically generated labels affect hospitals with fewer examples of rare conditions.",
+    },
+  ],
+};
 
 export const publicationSeo = {
   renseg: {

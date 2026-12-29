@@ -1,5 +1,5 @@
 import { leukocyteNet, portfolio, renseg } from "@/data/portfolio";
-import { absoluteUrl, publicationSeo, siteConfig } from "@/data/site";
+import { absoluteUrl, graduateResearch, publicationSeo, siteConfig } from "@/data/site";
 
 export const dynamic = "force-static";
 
@@ -37,6 +37,15 @@ Canonical URL: ${siteConfig.url}
 ${portfolio.about.join("\n\n")}
 
 Focus areas: ${portfolio.focusAreas.join(", ")}.
+
+## Graduate research interests
+
+${graduateResearch.description}
+Research statement: ${absoluteUrl(siteConfig.routes.research)}
+Academic CV: ${absoluteUrl(portfolio.links.cv)}
+
+Proposed research questions:
+${list(graduateResearch.questions.map((question) => question.title))}
 
 ## Career interests
 

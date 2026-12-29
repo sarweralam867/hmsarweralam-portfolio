@@ -133,6 +133,9 @@ body:has(.hero) .nav-shell { background: rgb(255 255 255 / 95%); border-color: v
 .focus-list span, .tag-row span { padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: white; color: #444444; font-size: .68rem; font-weight: 700; }
 
 .research-section { background: #f8f8f8; color: var(--ink); }
+.research-section .section-heading { margin-bottom: 12px; }
+.research-profile-link { display: inline-flex; align-items: center; gap: 6px; margin-bottom: 32px; color: var(--accent-dark); font-size: .92rem; font-weight: 600; }
+.research-profile-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .research-section .eyebrow { color: var(--accent-dark); }.research-section .section-description { color: var(--muted); }
 .publication-list { display: grid; gap: 14px; }
 .publication-card { display: grid; grid-template-columns: 48px 1fr 105px; gap: 24px; padding: 30px; border: 1px solid rgba(220,220,220,.16); border-radius: 18px; background: rgba(255,255,255,.035); transition: background .25s, transform .25s; }
@@ -236,10 +239,10 @@ footer { padding: 25px 0; background: #000000; color: #dddddd; font-size: .68rem
 }
 .floating-profiles a:is(:hover, :focus-visible) { background: var(--accent); color: white; }
 @media (prefers-reduced-motion: no-preference) {
-  .floating-profiles a { animation: profile-float 2.8s ease-in-out infinite; }
-  .floating-profiles a:nth-child(4n+2) { animation-delay: -2.1s; }
-  .floating-profiles a:nth-child(4n+3) { animation-delay: -1.4s; }
-  .floating-profiles a:nth-child(4n) { animation-delay: -.7s; }
+  .floating-profiles a { animation: profile-float 3.6s ease-in-out infinite; }
+  .floating-profiles a:nth-child(4n+2) { animation-delay: -2.7s; }
+  .floating-profiles a:nth-child(4n+3) { animation-delay: -1.8s; }
+  .floating-profiles a:nth-child(4n) { animation-delay: -.9s; }
   .floating-profiles a:is(:hover, :focus-visible) { animation-play-state: paused; }
 }
 @keyframes profile-float {

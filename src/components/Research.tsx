@@ -1,6 +1,7 @@
 import { ArrowUpRight, FileText } from "lucide-react";
 import Link from "next/link";
 import { portfolio } from "@/data/portfolio";
+import { siteConfig } from "@/data/site";
 import { SectionHeading } from "./SectionHeading";
 
 export function Research() {
@@ -12,6 +13,9 @@ export function Research() {
           title="Research with clinical and practical intent."
           description="Published work in medical computer vision and explainable learning, with ongoing research in privacy-preserving federated AI."
         />
+        <Link className="research-profile-link" href={siteConfig.routes.research}>
+          Research statement for prospective supervisors <ArrowUpRight size={17} aria-hidden="true" />
+        </Link>
         <div className="publication-list">
           {portfolio.publications.map((publication, index) => (
             <article className="publication-card" key={publication.title}>

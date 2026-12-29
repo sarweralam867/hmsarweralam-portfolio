@@ -13,6 +13,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
+      url: absoluteUrl(siteConfig.routes.research),
+      lastModified: new Date("2026-12-30"),
+    },
+    {
       url: absoluteUrl(siteConfig.routes.renseg),
       lastModified,
       changeFrequency: "monthly",

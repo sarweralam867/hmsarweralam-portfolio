@@ -1,5 +1,5 @@
 import { portfolio } from "@/data/portfolio";
-import { absoluteUrl, publicationSeo, siteConfig } from "@/data/site";
+import { absoluteUrl, graduateResearch, publicationSeo, siteConfig } from "@/data/site";
 
 export const dynamic = "force-static";
 
@@ -14,6 +14,8 @@ Name variants: ${siteConfig.alternateNames.join(", ")}.
 ${siteConfig.careerInterests}
 
 ## Primary pages
+
+- [Graduate research interests](${absoluteUrl(siteConfig.routes.research)}): ${graduateResearch.description}
 
 - [Portfolio](${siteConfig.url}): Experience, research, projects, skills, education, and contact information.
 - [RenSeg case study](${absoluteUrl(siteConfig.routes.renseg)}): ${publicationSeo.renseg.description}
