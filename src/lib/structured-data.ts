@@ -26,6 +26,7 @@ export function getProfileStructuredData() {
         inLanguage: siteConfig.language,
         isPartOf: { "@id": websiteId },
         mainEntity: { "@id": personId },
+        primaryImageOfPage: { "@id": `${personId}-portrait` },
         hasPart: siteConfig.projectRepositories.map((project) => ({
           "@type": "SoftwareSourceCode",
           name: project.name,
@@ -40,6 +41,15 @@ export function getProfileStructuredData() {
         "@id": personId,
         name: siteConfig.name,
         alternateName: siteConfig.alternateNames,
+        image: {
+          "@type": "ImageObject",
+          "@id": `${personId}-portrait`,
+          url: absoluteUrl(siteConfig.portrait),
+          contentUrl: absoluteUrl(siteConfig.portrait),
+          caption: siteConfig.name,
+          width: 800,
+          height: 800,
+        },
         description: siteConfig.description,
         homeLocation: { "@type": "Place", name: portfolio.location },
         mainEntityOfPage: { "@id": `${siteConfig.url}/#profile-page` },

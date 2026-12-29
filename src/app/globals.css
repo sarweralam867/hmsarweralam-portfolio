@@ -74,7 +74,9 @@ body:has(.hero) .nav-shell { background: rgb(255 255 255 / 95%); border-color: v
 .social-row { display: flex; gap: 10px; margin-top: 28px; }
 .social-row a { display: grid; width: 39px; height: 39px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: rgba(255,255,255,.7); transition: color .2s, border .2s; }
 .social-row a:hover { border-color: var(--accent); color: var(--accent); }
-.identity-card { position: relative; display: grid; place-items: center; aspect-ratio: 1; }
+.identity-card { display: grid; justify-items: center; gap: 12px; }
+.portrait-frame { position: relative; display: grid; place-items: center; width: min(100%, 360px); aspect-ratio: 1; }
+.portrait-frame img { width: 58%; height: auto; border-radius: 50%; border: 2px solid var(--accent-dark); padding: 3px; background: white; }
 .orbits { position: absolute; inset: 2%; pointer-events: none; overflow: clip; overflow-clip-margin: 10px; }
 .orbits span { position: absolute; inset: 0; border: 1px solid #40157730; border-radius: 50%; color: var(--accent); transform: rotate(-48deg); animation: revolve 32s linear infinite; }
 .orbits span:nth-child(2) { inset: 8%; color: #401577; border-color: #40157730; transform: rotate(115deg); animation: revolve 24s linear infinite reverse; }

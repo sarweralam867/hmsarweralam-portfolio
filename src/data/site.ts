@@ -1,6 +1,7 @@
 export const siteConfig = {
   url: "https://hmsarweralam-portfolio.vercel.app",
   name: "H. M. Sarwer Alam",
+  portrait: "/h-m-sarwer-alam.jpg",
   shortName: "Sarwer Alam",
   alternateNames: ["Sarwer Alam", "Sarwer", "H.M. Sarwer Alam", "H M Sarwer Alam"],
   title: "H. M. Sarwer Alam | Software Engineer & AI/ML Researcher",

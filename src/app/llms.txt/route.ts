@@ -21,6 +21,8 @@ ${siteConfig.careerInterests}
 
 ## Authoritative profiles
 
+- [Portrait of ${siteConfig.name}](${absoluteUrl(siteConfig.portrait)})
+
 - [GitHub](${siteConfig.profiles.github})
 - [LinkedIn](${siteConfig.profiles.linkedin})
 - [Google Scholar](${siteConfig.profiles.scholar})

@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { siteConfig } from "@/data/site";
 import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
@@ -22,8 +24,11 @@ export function Hero() {
           </div>
         </div>
         <aside className="identity-card" aria-label="Professional profile summary">
-          <div className="orbits" aria-hidden="true">
-            <span /><span /><span />
+          <div className="portrait-frame">
+            <div className="orbits" aria-hidden="true">
+              <span /><span /><span />
+            </div>
+            <Image src={siteConfig.portrait} alt={portfolio.name} width={800} height={800} unoptimized loading="eager" />
           </div>
           <div className="achievement-panel">
             <p className="eyebrow">Highlights</p>

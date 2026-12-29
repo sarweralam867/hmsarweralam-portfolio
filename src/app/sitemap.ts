@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: absoluteUrl(siteConfig.routes.home),
+      images: [absoluteUrl(siteConfig.portrait)],
       lastModified: new Date("2026-12-30"),
       changeFrequency: "weekly",
       priority: 1,

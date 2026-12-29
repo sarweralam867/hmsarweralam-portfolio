@@ -22,6 +22,7 @@ Canonical URL: ${siteConfig.url}
 ## Identity
 
 - Name: ${siteConfig.name}
+- Portrait: ${absoluteUrl(siteConfig.portrait)}
 - Name variants: ${siteConfig.alternateNames.join(", ")}
 - Professional title: ${portfolio.title}
 - Location: ${portfolio.location}
