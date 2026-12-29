@@ -8,7 +8,7 @@ import styles from "./research.module.css";
 
 const url = absoluteUrl(siteConfig.routes.research);
 const title = `${siteConfig.name} | Medical AI research interests`;
-const { description, interests, departments, contribution } = graduateResearch;
+const { description, interests, contribution } = graduateResearch;
 const images = [absoluteUrl("/opengraph-image")];
 
 export const metadata: Metadata = {
@@ -42,9 +42,7 @@ export default function ResearchPage() {
       <header>
         <p className="eyebrow">{siteConfig.name} · Research interests</p>
         <h1>Trustworthy AI for medical imaging</h1>
-        <p className={styles.lead}>
-          I am seeking PhD and master’s by research opportunities in computer vision and machine learning, with a focus on medical imaging.
-        </p>
+        <p className={styles.lead}>{interests}</p>
         <p>
           I am pursuing an M.Sc. in Computer Science and Engineering at BRAC University in Dhaka.
           My published work covers kidney CT image analysis and white blood cell classification.
@@ -57,22 +55,7 @@ export default function ResearchPage() {
         </div>
       </header>
       <section>
-        <h2>Research interests</h2>
-        <p>{interests}</p>
-        <table className={styles.departments}>
-          <caption>Department preferences for graduate study</caption>
-          <thead>
-            <tr><th scope="col">Department</th><th scope="col">Priority</th></tr>
-          </thead>
-          <tbody>
-            {departments.map(({ name, priority }) => (
-              <tr key={name}><th scope="row">{name}</th><td>{priority}</td></tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-      <section>
-        <h2>Research experience</h2>
+        <h2>Selected research</h2>
         {portfolio.publications.map((paper) => (
           <article key={paper.title}>
             <p className={styles.venue}>{paper.status} · {paper.venue} · {paper.year}</p>
@@ -87,10 +70,9 @@ export default function ResearchPage() {
           </article>
         ))}
       </section>
-      <section>
-        <h2>Research opportunities</h2>
-        <p>{contribution}</p>
-        <p>Thank you for considering my profile for a suitable graduate research position.</p>
+      <section className={styles.contact}>
+        <h2>Graduate research opportunities</h2>
+        <p>I am seeking a PhD or a master’s by research in medical image analysis. {contribution}</p>
         <a href={portfolio.links.email}>{portfolio.email} <ArrowUpRight size={16} /></a>
       </section>
     </main>

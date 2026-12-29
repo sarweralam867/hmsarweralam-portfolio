@@ -61,18 +61,8 @@ export const siteConfig = {
 export const graduateResearch = {
   title: "Medical AI research | PhD and master’s by research",
   description: "H. M. Sarwer Alam is seeking PhD and master’s by research opportunities in medical computer vision, explainable AI and federated learning.",
-  interests: "My research interests include medical image segmentation and classification, explainable AI, and federated learning. I am particularly interested in developing models that perform reliably across clinical settings, especially when expert annotations are limited.",
-  departments: [
-    { name: "Computer Science", priority: "Very high" },
-    { name: "Computer Science and Engineering", priority: "Very high" },
-    { name: "Artificial Intelligence", priority: "Very high" },
-    { name: "Machine Learning", priority: "Very high" },
-    { name: "Biomedical Informatics", priority: "High" },
-    { name: "Biomedical Engineering", priority: "High" },
-    { name: "Electrical and Computer Engineering", priority: "High" },
-    { name: "Data Science", priority: "Medium-high" },
-  ],
-  contribution: "I would be grateful for the opportunity to contribute to ongoing research in your laboratory. Drawing on my experience in medical image analysis and software engineering, I can assist with developing models, evaluating their performance, and writing reproducible research code.",
+  interests: "I study how computer vision models analyze medical images. My goal is to make these models reliable across hospitals, especially when few images have been labeled by specialists.",
+  contribution: "I would be grateful for the opportunity to contribute to your laboratory through model development, evaluation on clinical datasets, and reproducible software.",
 };
 
 export const publicationSeo = {

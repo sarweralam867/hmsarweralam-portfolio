@@ -6,7 +6,7 @@
   line-height: 1.75;
   overflow-wrap: anywhere;
 }
-.page header { margin-top: clamp(42px, 7vw, 84px); }
+.page header { margin-top: clamp(36px, 5vw, 60px); }
 .page :is(h1, h2) {
   font-family: var(--font-serif);
   color: var(--ink);
@@ -14,19 +14,21 @@
   line-height: 1.1;
   text-wrap: balance;
 }
-.page h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); }
+.page h1 { font-size: clamp(2.4rem, 5.5vw, 4rem); }
 .page h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); }
 .page h3 { color: var(--ink); font-weight: 600; line-height: 1.45; font-size: 1.1rem; }
 .page .lead { font-size: 1.2rem; color: var(--ink); margin: 24px 0 14px; }
 .page section { margin-top: 46px; border-top: 1px solid var(--line); padding-top: 36px; }
 .page article { margin-top: 26px; }
-.departments { width: 100%; margin-top: 24px; text-align: left; font-size: .94rem; }
-.departments caption { text-align: left; font-weight: 600; color: var(--ink); margin-bottom: 10px; }
-.departments :is(th, td) { border-bottom: 1px solid var(--line); padding: 9px 0; text-align: left; }
-.departments thead { color: var(--accent-dark); }
-.departments tbody th { font-weight: 400; }
-.departments tr > :last-child { padding-left: 14px; text-align: right; white-space: nowrap; }
-.page section > p + p { margin-bottom: 14px; }
+.page article + article { border-top: 1px solid var(--line); padding-top: 24px; }
+.page .contact {
+  border: 0;
+  border-left: 3px solid var(--accent);
+  background: #40157708;
+  padding: clamp(18px, 4vw, 30px);
+}
+.contact h2 { font-size: clamp(1.6rem, 3vw, 2rem); }
+.page .contact p { margin: 12px 0 16px; }
 .page h3 + p, .page h2 + p { margin: 8px 0; }
 .venue { color: var(--accent-dark); font-weight: 600; font-size: .85rem; margin-bottom: 6px; }
 .links { display: flex; gap: 8px 22px; flex-wrap: wrap; margin-top: 12px; }

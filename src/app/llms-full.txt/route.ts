@@ -46,9 +46,6 @@ Academic CV: ${absoluteUrl(portfolio.links.cv)}
 
 ${graduateResearch.interests}
 
-Department preferences for graduate study:
-${list(graduateResearch.departments.map(({ name, priority }) => `${name} — ${priority} priority`))}
-
 ${graduateResearch.contribution}
 
 ## Career interests
