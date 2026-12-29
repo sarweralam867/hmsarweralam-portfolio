@@ -13,6 +13,11 @@ Name variants: ${siteConfig.alternateNames.join(", ")}.
 
 ${siteConfig.careerInterests}
 
+## Graduate research
+
+Research domains: ${graduateResearch.domains.join("; ")}.
+Preferred academic programs: ${graduateResearch.programs.join("; ")}.
+
 ## Primary pages
 
 - [Graduate research interests](${absoluteUrl(siteConfig.routes.research)}): ${graduateResearch.description}

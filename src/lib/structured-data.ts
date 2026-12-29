@@ -1,5 +1,5 @@
 import { leukocyteNet, portfolio, renseg } from "@/data/portfolio";
-import { absoluteUrl, publicationSeo, siteConfig } from "@/data/site";
+import { absoluteUrl, graduateResearch, publicationSeo, siteConfig } from "@/data/site";
 
 const personId = `${siteConfig.url}/#person`;
 const websiteId = `${siteConfig.url}/#website`;
@@ -66,6 +66,7 @@ export function getProfileStructuredData() {
           { "@type": "Organization", name: "ELITE Research Lab LLC" },
         ],
         knowsAbout: [
+          ...graduateResearch.domains,
           "Software Engineering",
           "Backend Development",
           "Python",
@@ -80,6 +81,12 @@ export function getProfileStructuredData() {
           "Federated Learning",
           "Healthcare Artificial Intelligence",
         ],
+        subjectOf: {
+          "@type": "WebPage",
+          url: absoluteUrl(siteConfig.routes.research),
+          name: graduateResearch.title,
+          description: graduateResearch.description,
+        },
         award: ["Best Thesis Award, Spring 2024, BRAC University"],
       },
       getArticleStructuredData("renseg"),

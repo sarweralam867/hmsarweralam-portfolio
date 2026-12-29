@@ -19,6 +19,43 @@
 .page h3 { color: var(--ink); font-weight: 600; line-height: 1.45; font-size: 1.1rem; }
 .page .lead { font-size: 1.2rem; color: var(--ink); margin: 24px 0 14px; }
 .page section { margin-top: 46px; border-top: 1px solid var(--line); padding-top: 36px; }
+.domains {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 12px;
+  margin: 22px 0 26px;
+}
+.domains li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #40157708;
+  border: 1px solid #4015771c;
+  border-radius: 14px;
+  color: var(--accent-dark);
+  font-weight: 600;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.domains svg {
+  box-sizing: content-box;
+  flex: none;
+  padding: 10px;
+  border-radius: 12px;
+  color: white;
+  background: var(--accent);
+}
+.page .programHeading { font-size: 1rem; margin-bottom: 12px; }
+.programs { display: flex; flex-wrap: wrap; gap: 8px; }
+.programs li {
+  border: 1px solid #40157738;
+  border-radius: 24px;
+  padding: 7px 12px;
+  color: var(--accent-dark);
+  font-size: .84rem;
+  line-height: 1.4;
+}
 .page article { margin-top: 26px; }
 .page article + article { border-top: 1px solid var(--line); padding-top: 24px; }
 .page .contact {

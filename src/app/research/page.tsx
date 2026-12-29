@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, FileText, Mail } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, BrainCircuit, FileText, Mail, Network, ScanLine, ShieldCheck } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { portfolio } from "@/data/portfolio";
 import { absoluteUrl, graduateResearch, siteConfig } from "@/data/site";
@@ -8,12 +8,14 @@ import styles from "./research.module.css";
 
 const url = absoluteUrl(siteConfig.routes.research);
 const title = `${siteConfig.name} | Medical AI research interests`;
-const { description, interests, contribution } = graduateResearch;
+const { description, interests, contribution, domains, programs } = graduateResearch;
+const domainIcons = [BrainCircuit, ScanLine, ShieldCheck, Network];
 const images = [absoluteUrl("/opengraph-image")];
 
 export const metadata: Metadata = {
   title: graduateResearch.title,
   description,
+  keywords: [...domains, ...programs],
   alternates: { canonical: url },
   openGraph: { title, description, url, type: "website", images },
   twitter: { card: "summary_large_image", title, description, images },
@@ -28,6 +30,13 @@ export default function ResearchPage() {
         name: title,
         url,
         description,
+        about: domains.map((name) => ({ "@type": "Thing", name })),
+        mentions: {
+          "@type": "ItemList",
+          name: "Preferred academic programs",
+          itemListOrder: "https://schema.org/ItemListUnordered",
+          itemListElement: programs.map((name) => ({ "@type": "Thing", name })),
+        },
         isPartOf: { "@id": absoluteUrl("/#website") },
         author: {
           "@type": "Person",
@@ -54,6 +63,24 @@ export default function ResearchPage() {
           <a href={siteConfig.profiles.orcid}>ORCID <ArrowUpRight size={16} /></a>
         </div>
       </header>
+      <section>
+        <h2>Research domains</h2>
+        <ul className={styles.domains}>
+          {domains.map((domain, index) => {
+            const Icon = domainIcons[index];
+            return (
+              <li key={domain}>
+                <Icon size={22} aria-hidden="true" />
+                {domain}
+              </li>
+            );
+          })}
+        </ul>
+        <h3 className={styles.programHeading}>Preferred academic programs</h3>
+        <ul className={styles.programs}>
+          {programs.map((program) => <li key={program}>{program}</li>)}
+        </ul>
+      </section>
       <section>
         <h2>Selected research</h2>
         {portfolio.publications.map((paper) => (

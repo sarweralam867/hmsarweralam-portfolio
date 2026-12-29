@@ -6,7 +6,7 @@ export const siteConfig = {
   alternateNames: ["Sarwer Alam", "Sarwer", "H.M. Sarwer Alam", "H M Sarwer Alam"],
   title: "H. M. Sarwer Alam | Software Engineer & AI/ML Researcher",
   description:
-    "H. M. Sarwer Alam is a software engineer and AI/ML researcher in Dhaka with experience teaching programming and data structures at BRAC University.",
+    "H. M. Sarwer Alam is a software engineer and AI researcher in Dhaka focused on medical computer vision, explainable AI and federated learning.",
   careerInterests: "Sarwer is interested in software engineer and computer science lecturer roles. His teaching experience is as a student tutor and undergraduate teaching assistant at BRAC University.",
   locale: "en_US",
   language: "en",
@@ -59,8 +59,20 @@ export const siteConfig = {
 } as const;
 
 export const graduateResearch = {
+  domains: [
+    "Artificial Intelligence & Machine Learning",
+    "Computer Vision & Medical Image Analysis",
+    "Explainable & Trustworthy AI",
+    "Federated & Privacy-Preserving Learning",
+  ],
+  programs: [
+    "Computer Science",
+    "Computer Science and Engineering",
+    "Artificial Intelligence",
+    "Biomedical Informatics",
+  ],
   title: "Medical AI research | PhD and master’s by research",
-  description: "H. M. Sarwer Alam is seeking PhD and master’s by research opportunities in medical computer vision, explainable AI and federated learning.",
+  description: "H. M. Sarwer Alam seeks PhD or master’s by research opportunities in computer science, AI and biomedical informatics, focusing on trustworthy medical imaging.",
   interests: "I study how computer vision models analyze medical images. My goal is to make these models reliable across hospitals, especially when few images have been labeled by specialists.",
   contribution: "I would be grateful for the opportunity to contribute to your laboratory through model development, evaluation on clinical datasets, and reproducible software.",
 };

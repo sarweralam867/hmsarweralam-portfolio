@@ -46,6 +46,9 @@ Academic CV: ${absoluteUrl(portfolio.links.cv)}
 
 ${graduateResearch.interests}
 
+Research domains: ${graduateResearch.domains.join("; ")}.
+Preferred academic programs: ${graduateResearch.programs.join("; ")}.
+
 ${graduateResearch.contribution}
 
 ## Career interests
