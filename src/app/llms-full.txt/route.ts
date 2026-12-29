@@ -22,18 +22,26 @@ Canonical URL: ${siteConfig.url}
 ## Identity
 
 - Name: ${siteConfig.name}
+- Name variants: ${siteConfig.alternateNames.join(", ")}
 - Professional title: ${portfolio.title}
 - Location: ${portfolio.location}
 - GitHub: ${siteConfig.profiles.github}
 - LinkedIn: ${siteConfig.profiles.linkedin}
 - Google Scholar: ${siteConfig.profiles.scholar}
 - ORCID: ${siteConfig.profiles.orcid}
+- ResearchGate: ${siteConfig.profiles.researchGate}
 
 ## Professional summary
 
 ${portfolio.about.join("\n\n")}
 
 Focus areas: ${portfolio.focusAreas.join(", ")}.
+
+## Career interests
+
+${siteConfig.careerInterests}
+
+${portfolio.skillGroups.map((group) => `- ${group.title}: ${group.items.join(", ")}`).join("\n")}
 
 ## Experience
 

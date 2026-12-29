@@ -2,9 +2,11 @@ export const siteConfig = {
   url: "https://hmsarweralam-portfolio.vercel.app",
   name: "H. M. Sarwer Alam",
   shortName: "Sarwer Alam",
+  alternateNames: ["Sarwer Alam", "Sarwer", "H.M. Sarwer Alam", "H M Sarwer Alam"],
   title: "H. M. Sarwer Alam | Software Engineer & AI/ML Researcher",
   description:
-    "Portfolio of H. M. Sarwer Alam, a software engineer and AI/ML researcher focused on backend development, medical image analysis, explainable AI, RAG, and healthcare AI.",
+    "H. M. Sarwer Alam is a software engineer and AI/ML researcher in Dhaka with experience teaching programming and data structures at BRAC University.",
+  careerInterests: "Sarwer is interested in software engineer and computer science lecturer roles. His teaching experience is as a student tutor and undergraduate teaching assistant at BRAC University.",
   locale: "en_US",
   language: "en",
   email: "Sarweralam867@gmail.com",
@@ -13,6 +15,7 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/in/h-m-sarwer-alam-893431203",
     scholar: "https://scholar.google.com/citations?hl=en&user=1xFdkToAAAAJ",
     orcid: "https://orcid.org/0009-0002-2350-1994",
+    researchGate: "https://www.researchgate.net/profile/H-M-Sarwer-Alam",
   },
   routes: {
     home: "/",

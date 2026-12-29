@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: siteConfig.title,
-    description: "Software engineer and AI/ML researcher building backend systems and research-driven healthcare AI.",
+    description: siteConfig.description,
     url: "/",
     siteName: `${siteConfig.name} Portfolio`,
     locale: siteConfig.locale,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: siteConfig.title,
-    description: "Software engineer and AI/ML researcher building backend systems and research-driven healthcare AI.",
+    description: siteConfig.description,
     images: ["/opengraph-image"],
   },
 };

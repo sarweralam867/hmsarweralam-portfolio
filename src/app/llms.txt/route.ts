@@ -8,7 +8,10 @@ export function GET() {
 
 > ${portfolio.title}. ${portfolio.headline}
 
-This is the canonical portfolio of ${siteConfig.name}, a software engineer and published AI/ML researcher based in Dhaka, Bangladesh.
+${siteConfig.description}
+Name variants: ${siteConfig.alternateNames.join(", ")}.
+
+${siteConfig.careerInterests}
 
 ## Primary pages
 
@@ -22,6 +25,7 @@ This is the canonical portfolio of ${siteConfig.name}, a software engineer and p
 - [LinkedIn](${siteConfig.profiles.linkedin})
 - [Google Scholar](${siteConfig.profiles.scholar})
 - [ORCID](${siteConfig.profiles.orcid})
+- [ResearchGate](${siteConfig.profiles.researchGate})
 
 ## Publications
 

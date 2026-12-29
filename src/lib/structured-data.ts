@@ -39,7 +39,10 @@ export function getProfileStructuredData() {
         "@type": "Person",
         "@id": personId,
         name: siteConfig.name,
-        alternateName: [siteConfig.shortName, "H.M. Sarwer Alam"],
+        alternateName: siteConfig.alternateNames,
+        description: siteConfig.description,
+        homeLocation: { "@type": "Place", name: portfolio.location },
+        mainEntityOfPage: { "@id": `${siteConfig.url}/#profile-page` },
         url: siteConfig.url,
         jobTitle: ["Software Engineer", "AI/ML Researcher"],
         sameAs: Object.values(siteConfig.profiles),
@@ -55,6 +58,11 @@ export function getProfileStructuredData() {
         knowsAbout: [
           "Software Engineering",
           "Backend Development",
+          "Python",
+          "FastAPI",
+          "Django",
+          "Data Structures",
+          "Computer Science Education",
           "Machine Learning",
           "Medical Image Analysis",
           "Explainable Artificial Intelligence",
@@ -63,11 +71,9 @@ export function getProfileStructuredData() {
           "Healthcare Artificial Intelligence",
         ],
         award: ["Best Thesis Award, Spring 2024, BRAC University"],
-        subjectOf: [
-          { "@id": `${absoluteUrl(siteConfig.routes.renseg)}#article` },
-          { "@id": `${absoluteUrl(siteConfig.routes.leukocyteNet)}#article` },
-        ],
       },
+      getArticleStructuredData("renseg"),
+      getArticleStructuredData("leukocyteNet"),
     ],
   };
 }
@@ -94,7 +100,9 @@ export function getArticleStructuredData(key: PublicationKey) {
     datePublished: publication.datePublished,
     inLanguage: siteConfig.language,
     author: publication.authors.map((name) =>
-      name === siteConfig.name ? { "@id": personId } : { "@type": "Person", name },
+      name === siteConfig.name
+        ? { "@type": "Person", "@id": personId, name, url: siteConfig.url }
+        : { "@type": "Person", name },
     ),
     publisher: {
       "@type": "Organization",
