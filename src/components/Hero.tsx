@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { siteConfig } from "@/data/site";
 import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
@@ -29,7 +28,7 @@ export function Hero() {
             <div className="orbits" aria-hidden="true">
               <span /><span />
             </div>
-            <Image src={siteConfig.portrait} alt={portfolio.name} width={800} height={800} unoptimized loading="eager" />
+            <Image src="/sarwer-alam-seated.webp" alt={portfolio.name} width={956} height={1228} unoptimized loading="eager" />
           </div>
           <div className="achievement-panel">
             <div className="metric-grid">
