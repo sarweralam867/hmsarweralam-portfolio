@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { GraduationCap } from "lucide-react";
+import { GraduationCap, House, Mail } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 
@@ -15,11 +15,23 @@ function OrcidIcon({ size }: { size: number }) {
   );
 }
 
+function ResearchGateIcon({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+      <text x="1" y="21" fontFamily="Georgia, serif" fontSize="21">R</text>
+      <text x="14" y="10" fontFamily="Arial, sans-serif" fontSize="11">G</text>
+    </svg>
+  );
+}
+
 const profiles = [
   { label: "LinkedIn", href: siteConfig.profiles.linkedin, Icon: LinkedInIcon },
   { label: "GitHub", href: siteConfig.profiles.github, Icon: GitHubIcon },
   { label: "ORCID", href: siteConfig.profiles.orcid, Icon: OrcidIcon },
   { label: "Google Scholar", href: siteConfig.profiles.scholar, Icon: GraduationCap },
+  { label: "ResearchGate", href: "https://www.researchgate.net/profile/H-M-Sarwer-Alam", Icon: ResearchGateIcon },
+  { label: "Email", href: `mailto:${siteConfig.email}`, Icon: Mail },
+  { label: "Portfolio home", href: "#home", Icon: House },
 ];
 
 export function FloatingProfiles() {
@@ -39,7 +51,14 @@ export function FloatingProfiles() {
   return (
     <nav className="floating-profiles" aria-label="Professional profiles" inert={!visible}>
       {profiles.map(({ label, href, Icon }) => (
-        <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
+        <a
+          key={label}
+          href={href}
+          target={href.startsWith("https:") ? "_blank" : undefined}
+          rel="noopener noreferrer"
+          aria-label={label}
+          title={label}
+        >
           <Icon size={21} />
         </a>
       ))}

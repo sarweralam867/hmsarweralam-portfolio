@@ -206,19 +206,31 @@ footer { padding: 25px 0; background: #000000; color: #dddddd; font-size: .68rem
 }
 .floating-profiles a:is(:hover, :focus-visible) { background: var(--accent); color: white; }
 @media (prefers-reduced-motion: no-preference) {
-  .floating-profiles svg { animation: profile-float 3.6s ease-in-out infinite; }
-  .floating-profiles a:nth-child(2) svg { animation-delay: -.6s; }
-  .floating-profiles a:nth-child(3) svg { animation-delay: -1.2s; }
-  .floating-profiles a:nth-child(4) svg { animation-delay: -1.8s; }
-  .floating-profiles:is(:hover, :focus-within) svg { animation-play-state: paused; }
+  .floating-profiles a { animation: profile-float 2.8s ease-in-out infinite; }
+  .floating-profiles a:nth-child(4n+2) { animation-delay: -2.1s; }
+  .floating-profiles a:nth-child(4n+3) { animation-delay: -1.4s; }
+  .floating-profiles a:nth-child(4n) { animation-delay: -.7s; }
+  .floating-profiles a:is(:hover, :focus-visible) { animation-play-state: paused; }
 }
-@keyframes profile-float { 50% { transform: translateY(-4px); } }
-@media (max-width: 1330px), (max-height: 480px) {
+@keyframes profile-float {
+  0%, 65%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-10px); }
+  80% { transform: translateY(-3px); }
+}
+@media (max-width: 1330px), (max-height: 580px) {
   .floating-profiles {
     inset: auto 12px calc(12px + env(safe-area-inset-bottom)) auto;
+    max-width: calc(100% - 24px);
     flex-direction: row;
     gap: 6px;
     transform: none;
+  }
+  .floating-profiles a {
+    width: 44px;
+    min-width: 0;
+    align-self: center;
+    height: auto;
+    aspect-ratio: 1;
   }
 }
 
