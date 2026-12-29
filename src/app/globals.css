@@ -76,14 +76,22 @@ body:has(.hero) .nav-shell { background: rgb(255 255 255 / 95%); border-color: v
 .social-row a:hover { border-color: var(--accent); color: var(--accent); }
 .identity-card { display: grid; justify-items: center; gap: 26px; }
 .portrait-frame { position: relative; display: grid; place-items: center; width: min(100%, 400px); aspect-ratio: 1.25; }
-.portrait-frame img {
+.hero-portrait {
   position: relative;
   width: 56%;
-  height: auto;
-  border-radius: 18px;
-  filter: grayscale(1) brightness(1.13) contrast(1.04);
-  transform: scaleX(-1);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
   box-shadow: 0 12px 30px #00000014;
+}
+.hero-portrait img {
+  position: absolute;
+  top: -54%;
+  left: -45%;
+  width: 190%;
+  max-width: none;
+  height: auto;
+  transform: scaleX(-1);
 }
 .orbits { position: absolute; inset: 0; pointer-events: none; }
 .orbits span {

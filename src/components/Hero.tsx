@@ -28,7 +28,9 @@ export function Hero() {
             <div className="orbits" aria-hidden="true">
               <span /><span />
             </div>
-            <Image src="/sarwer-alam-seated.webp" alt={portfolio.name} width={956} height={1228} unoptimized loading="eager" />
+            <div className="hero-portrait">
+              <Image src="/sarwer-alam-seated.webp" alt={portfolio.name} width={956} height={1228} unoptimized loading="eager" />
+            </div>
           </div>
           <div className="achievement-panel">
             <div className="metric-grid">
