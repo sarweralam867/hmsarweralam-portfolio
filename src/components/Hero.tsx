@@ -21,23 +21,22 @@ export function Hero() {
             <a href={portfolio.links.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GitHubIcon size={19} /></a>
             <a href={portfolio.links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon size={19} /></a>
             <a href={portfolio.links.email} aria-label="Email"><Mail size={19} /></a>
+            <p className="location">Based in {portfolio.location}</p>
           </div>
         </div>
         <aside className="identity-card" aria-label="Professional profile summary">
           <div className="portrait-frame">
             <div className="orbits" aria-hidden="true">
-              <span /><span /><span />
+              <span /><span />
             </div>
             <Image src={siteConfig.portrait} alt={portfolio.name} width={800} height={800} unoptimized loading="eager" />
           </div>
           <div className="achievement-panel">
-            <p className="eyebrow">Highlights</p>
             <div className="metric-grid">
               {portfolio.metrics.map((metric) => (
                 <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>
               ))}
             </div>
-            <p className="location">Based in {portfolio.location}</p>
           </div>
         </aside>
       </div>
